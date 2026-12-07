@@ -1,0 +1,6 @@
+flask
+requests
+gunicorn
+# Only if you turn on Google Drive backup (docs/GOOGLE_DRIVE_SETUP.md), remove the # on the next two lines:
+# google-api-python-client
+# google-auth
